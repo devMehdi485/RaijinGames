@@ -1,0 +1,44 @@
+.nav {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: var(--bottom-nav-height);
+  background: var(--bg);
+  border-top: 2px solid var(--border-strong);
+  display: flex;
+  z-index: 100;
+}
+
+.tab {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  color: var(--text-muted);
+  transition: color 0.15s;
+  text-decoration: none;
+}
+
+.tab:hover { color: var(--text); }
+
+.active {
+  color: var(--text);
+}
+
+.active::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  width: 24px;
+  height: 2px;
+  background: var(--text);
+}
+
+.label {
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}

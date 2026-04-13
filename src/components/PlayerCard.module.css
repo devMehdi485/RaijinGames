@@ -1,0 +1,24 @@
+.card { border: 2px solid var(--border-strong); position: relative; overflow: hidden; }
+.cornerTL, .cornerBR { position: absolute; width: 16px; height: 16px; }
+.cornerTL { top: 0; left: 0; border-right: 2px solid rgba(0,0,0,0.1); border-bottom: 2px solid rgba(0,0,0,0.1); }
+.cornerBR { bottom: 0; right: 0; border-left: 2px solid rgba(0,0,0,0.1); border-top: 2px solid rgba(0,0,0,0.1); }
+.kanji { position: absolute; top: -15px; right: -8px; font-family: var(--font-display); font-size: 90px; color: rgba(0,0,0,0.035); line-height: 1; pointer-events: none; }
+.top { padding: 16px 16px 14px; display: flex; align-items: center; gap: 12px; position: relative; }
+.avatar { width: 48px; height: 48px; border: 2px solid var(--border-strong); display: flex; align-items: center; justify-content: center; font-family: var(--font-display); font-size: 16px; flex-shrink: 0; position: relative; }
+.avatar::after { content: ''; position: absolute; inset: -4px; border: 1px solid rgba(0,0,0,0.08); }
+.info { flex: 1; min-width: 0; }
+.name { font-family: var(--font-display); font-size: 16px; line-height: 1.2; }
+.title { font-size: 10px; color: var(--text); margin-top: 3px; letter-spacing: 0.5px; border: 1px solid var(--border); display: inline-block; padding: 1px 8px; }
+.rankSection { text-align: right; }
+.rankLabel { font-size: 9px; color: var(--text-muted); text-transform: uppercase; letter-spacing: 1.5px; }
+.rankVal { font-family: var(--font-display); font-size: 14px; margin-top: 2px; }
+.stats { display: grid; grid-template-columns: 1fr 1fr 1fr 1fr; border-top: 2px solid var(--border-strong); }
+.stat { padding: 14px 8px; text-align: center; border-right: 1px solid var(--border); }
+.stat:last-child { border-right: none; }
+.statVal { font-family: var(--font-display); font-size: 18px; line-height: 1; }
+.statLabel { font-size: 8px; color: var(--text-muted); margin-top: 5px; letter-spacing: 1px; }
+.xpBar { padding: 10px 16px; background: var(--bg-surface); display: flex; align-items: center; gap: 10px; border-top: 1px solid var(--border); }
+.xpLabel { font-family: var(--font-display); font-size: 11px; flex-shrink: 0; }
+.xpTrack { flex: 1; height: 6px; background: var(--border); position: relative; border: 1px solid #ccc; }
+.xpFill { position: absolute; top: 0; left: 0; height: 100%; background: var(--text); }
+.xpText { font-size: 10px; color: var(--text-muted); flex-shrink: 0; font-weight: 500; }

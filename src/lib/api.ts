@@ -5,25 +5,16 @@ export async function api<T = any>(
   options?: RequestInit & { token?: string }
 ): Promise<T> {
   const { token, ...fetchOptions } = options || {};
-
   const headers: Record<string, string> = {
     "Content-Type": "application/json",
     ...(options?.headers as Record<string, string>),
   };
+  if (token) headers["Authorization"] = `Bearer ${token}`;
 
-  if (token) {
-    headers["Authorization"] = `Bearer ${token}`;
-  }
-
-  const res = await fetch(`${API_URL}${path}`, {
-    ...fetchOptions,
-    headers,
-  });
-
+  const res = await fetch(`${API_URL}${path}`, { ...fetchOptions, headers });
   if (!res.ok) {
     const error = await res.json().catch(() => ({ error: "Network error" }));
     throw new Error(error.error || `API error ${res.status}`);
   }
-
   return res.json();
 }
