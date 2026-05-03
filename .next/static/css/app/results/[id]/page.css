@@ -1,0 +1,28 @@
+/*!***********************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[14].oneOf[5].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[14].oneOf[5].use[3]!./src/app/results/[id]/results.module.css ***!
+  \***********************************************************************************************************************************************************************************************************************************************************************************/
+.results_page__xwDks { max-width: 480px; margin: 0 auto; min-height: 100vh; padding: 0 20px; position: relative; overflow: hidden; }
+.results_kanji__r6fRt { position: absolute; top: -20px; right: -10px; font-family: var(--font-display); font-size: 180px; color: rgba(0,0,0,0.02); pointer-events: none; }
+.results_header__ZDa6V { text-align: center; padding: 40px 0 24px; position: relative; z-index: 1; }
+.results_title__TOlzn { font-family: var(--font-display); font-size: 28px; letter-spacing: -1px; }
+.results_line__rOMYr { width: 40px; height: 3px; background: var(--text); margin: 16px auto 0; }
+.results_myResult__NNR3G { text-align: center; padding: 20px 0; position: relative; z-index: 1; }
+.results_myRank__dMfGh { font-family: var(--font-display); font-size: 48px; }
+.results_myScore__2h0mU { font-size: 16px; color: var(--text-light); margin-top: 4px; }
+.results_podium__hKY2C { display: flex; justify-content: center; gap: 12px; padding: 20px 0; position: relative; z-index: 1; }
+.results_podiumItem__KPPwP { text-align: center; padding: 16px 12px; border: 2px solid var(--border); flex: 1 1; max-width: 120px; }
+.results_podiumMe__vtBTb { border-color: var(--border-strong); }
+.results_podiumRank__t1a0E { font-family: var(--font-display); font-size: 14px; color: var(--text-muted); }
+.results_podiumAvatar__0ExBQ { width: 40px; height: 40px; border: 2px solid var(--border-strong); display: flex; align-items: center; justify-content: center; font-size: 14px; font-weight: 700; margin: 8px auto; }
+.results_podiumName__3rY0T { font-size: 12px; font-weight: 700; }
+.results_podiumScore__Q8wjk { font-family: var(--font-display); font-size: 16px; margin-top: 4px; }
+.results_fullList__a5_2b { display: flex; flex-direction: column; gap: 4px; padding: 12px 0; position: relative; z-index: 1; }
+.results_listRow__IkTvs { display: flex; align-items: center; padding: 10px 12px; border: 1px solid var(--border); font-size: 13px; }
+.results_listMe__AvH87 { border-color: var(--border-strong); border-width: 2px; font-weight: 700; }
+.results_listRank__2wbCP { font-family: var(--font-display); width: 36px; }
+.results_listName__pLqD3 { flex: 1 1; }
+.results_listScore__2xc6z { font-family: var(--font-display); }
+.results_actions__93xCz { padding: 24px 0 40px; position: relative; z-index: 1; }
+.results_lobbyBtn__KJdfm { width: 100%; padding: 16px; background: var(--bg-dark); color: var(--text-invert); border: none; font-family: var(--font-display); font-size: 14px; letter-spacing: 1px; cursor: pointer; }
+.results_lobbyBtn__KJdfm:hover { opacity: 0.9; }
+

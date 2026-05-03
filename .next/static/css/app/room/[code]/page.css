@@ -1,0 +1,60 @@
+/*!**************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[14].oneOf[5].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[14].oneOf[5].use[3]!./src/components/Chat.module.css ***!
+  \**************************************************************************************************************************************************************************************************************************************************************************/
+.Chat_chat__JRDri { border: 2px solid var(--border-strong); display: flex; flex-direction: column; height: 280px; }
+.Chat_header__hyrqa { font-family: var(--font-display); font-size: 11px; padding: 8px 12px; border-bottom: 1px solid var(--border); letter-spacing: 1px; }
+.Chat_messages__e7b8d { flex: 1 1; overflow-y: auto; padding: 8px 12px; display: flex; flex-direction: column; gap: 4px; }
+.Chat_empty__RqIKa { text-align: center; color: var(--text-muted); font-size: 11px; padding: 20px 0; }
+.Chat_msg__5Pk3p { font-size: 12px; line-height: 1.4; }
+.Chat_mine__98V7k .Chat_author__zTKfX { color: var(--text); }
+.Chat_author__zTKfX { font-weight: 700; font-size: 11px; color: var(--text-light); margin-right: 6px; }
+.Chat_text__zNNpO { color: var(--text); }
+.Chat_inputRow__U6ZXY { display: flex; border-top: 1px solid var(--border); }
+.Chat_input__e4h_4 { flex: 1 1; padding: 10px 12px; border: none; background: transparent; font-size: 13px; color: var(--text); }
+.Chat_input__e4h_4::placeholder { color: var(--text-muted); }
+.Chat_sendBtn___5u0H { padding: 10px 14px; background: var(--bg-dark); color: var(--text-invert); border: none; cursor: pointer; transition: opacity 0.15s; }
+.Chat_sendBtn___5u0H:hover { opacity: 0.8; }
+.Chat_sendBtn___5u0H:disabled { opacity: 0.3; }
+
+/*!*******************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[14].oneOf[5].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[14].oneOf[5].use[3]!./src/app/room/[code]/room.module.css ***!
+  \*******************************************************************************************************************************************************************************************************************************************************************************/
+.room_page__TyHbd { max-width: 680px; margin: 0 auto; min-height: 100vh; display: flex; flex-direction: column; position: relative; }
+.room_nav__v8X9a { display: flex; justify-content: space-between; align-items: center; padding: 14px 20px; border-bottom: 2px solid var(--border-strong); }
+.room_leaveBtn__AzoOc { display: flex; align-items: center; gap: 6px; font-size: 12px; font-weight: 700; color: var(--text); background: transparent; border: none; cursor: pointer; letter-spacing: 0.5px; }
+.room_roomCode__GXin9 { font-family: var(--font-display); font-size: 16px; display: flex; align-items: center; gap: 6px; cursor: pointer; padding: 4px 12px; border: 2px solid var(--border-strong); position: relative; transition: background 0.15s; }
+.room_roomCode__GXin9:hover { background: var(--bg-surface); }
+.room_copiedTag__zknRW { position: absolute; top: -8px; right: -8px; font-size: 9px; background: var(--bg-dark); color: var(--text-invert); padding: 1px 6px; font-family: var(--font-body); font-weight: 700; letter-spacing: 0.5px; }
+.room_layout__q1HO_ { flex: 1 1; display: grid; grid-template-columns: 1fr 1fr; grid-gap: 0; gap: 0; }
+.room_leftCol__Vq6Oo { padding: 16px 20px; border-right: 1px solid var(--border); }
+.room_rightCol__9UZ6t { padding: 16px 20px; display: flex; flex-direction: column; gap: 12px; }
+.room_sectionTitle__ARp81 { font-family: var(--font-display); font-size: 12px; letter-spacing: 0.5px; margin-bottom: 12px; }
+.room_playerList__5Y8kS { display: flex; flex-direction: column; gap: 6px; }
+.room_playerRow__oLLWd { display: flex; align-items: center; gap: 10px; padding: 10px 12px; border: 1.5px solid var(--border-strong); }
+.room_playerAvatar__hhDfH { width: 30px; height: 30px; border: 1.5px solid var(--border-strong); display: flex; align-items: center; justify-content: center; font-size: 10px; font-weight: 700; flex-shrink: 0; }
+.room_playerName__OTROz { font-size: 13px; font-weight: 700; display: flex; align-items: center; gap: 6px; }
+.room_hostBadge___r0qh { font-size: 9px; color: var(--text-invert); background: var(--bg-dark); padding: 1px 6px; font-weight: 700; letter-spacing: 0.5px; }
+.room_emptySlot__b7hyE { display: flex; align-items: center; gap: 10px; padding: 10px 12px; border: 1.5px dashed var(--border); }
+.room_emptyAvatar__qPFo0 { width: 30px; height: 30px; border: 1.5px dashed var(--border); flex-shrink: 0; }
+.room_emptyText__npfqs { font-size: 12px; color: var(--text-muted); }
+.room_roomInfo__OlApm { border: 2px solid var(--border-strong); padding: 12px 14px; }
+.room_infoLabel__ojDjW { font-size: 9px; color: var(--text-muted); letter-spacing: 1.5px; text-transform: uppercase; }
+.room_infoVal__U3UL7 { font-family: var(--font-display); font-size: 14px; margin-top: 4px; }
+.room_bottomBar__fI7lh { display: flex; gap: 10px; padding: 16px 20px; border-top: 2px solid var(--border-strong); }
+.room_inviteBtn__jZeS_ { flex: 1 1; display: flex; align-items: center; justify-content: center; gap: 8px; padding: 14px; border: 2px solid var(--border-strong); background: transparent; font-size: 12px; font-weight: 700; cursor: pointer; font-family: inherit; letter-spacing: 0.5px; transition: background 0.15s; }
+.room_inviteBtn__jZeS_:hover { background: var(--bg-surface); }
+.room_startBtn__HZuMv { flex: 1 1; display: flex; align-items: center; justify-content: center; gap: 8px; padding: 14px; background: var(--bg-dark); color: var(--text-invert); border: 2px solid var(--bg-dark); font-size: 13px; font-family: var(--font-display); letter-spacing: 1px; cursor: pointer; transition: opacity 0.15s; }
+.room_startBtn__HZuMv:hover { opacity: 0.9; }
+.room_startBtn__HZuMv:disabled { opacity: 0.4; }
+.room_waitingHost__dwfRt { flex: 1 1; text-align: center; padding: 14px; font-size: 12px; color: var(--text-muted); border: 2px dashed var(--border); }
+.room_countdownOverlay__KHbul { position: fixed; inset: 0; background: rgba(0,0,0,0.85); display: flex; align-items: center; justify-content: center; z-index: 200; }
+.room_countdownNum__5UXsj { font-family: var(--font-display); font-size: 120px; color: var(--text-invert); }
+.room_errorFull__YGueF { display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 100vh; gap: 12px; padding: 20px; text-align: center; }
+.room_errorTitle___FrD6 { font-family: var(--font-display); font-size: 24px; }
+.room_backBtn__DBlGA { padding: 14px 28px; background: var(--bg-dark); color: var(--text-invert); border: none; font-size: 13px; font-family: var(--font-display); cursor: pointer; margin-top: 12px; }
+
+@media (max-width: 600px) {
+  .room_layout__q1HO_ { grid-template-columns: 1fr; }
+  .room_leftCol__Vq6Oo { border-right: none; border-bottom: 1px solid var(--border); }
+}
+

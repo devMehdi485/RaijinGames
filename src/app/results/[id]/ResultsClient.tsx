@@ -11,12 +11,19 @@ export default function ResultsClient({ sessionId, userId, token }: { sessionId:
   const router = useRouter();
 
   useEffect(() => {
+    // Primary source: rankings stashed by GameClient before navigation
+    try {
+      const stashed = sessionStorage.getItem(`results:${sessionId}`);
+      if (stashed) setRankings(JSON.parse(stashed));
+    } catch {}
+
+    // Fallback: listen in case the event arrives after mount (e.g. reconnect)
     try {
       const socket = getSocket(token);
       socket.on("game:results", (data: { rankings: Ranking[] }) => setRankings(data.rankings));
       return () => { socket.off("game:results"); };
     } catch {}
-  }, [token]);
+  }, [token, sessionId]);
 
   const myRank = rankings.find((r) => r.userId === userId);
   const podium = rankings.slice(0, 3);

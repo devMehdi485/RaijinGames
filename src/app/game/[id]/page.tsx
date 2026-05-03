@@ -8,5 +8,5 @@ export default async function GamePage({ params }: { params: Promise<{ id: strin
   const { data: { user } } = await supabase.auth.getUser();
   if (!user) redirect("/");
   const { data: session } = await supabase.auth.getSession();
-  return <GameClient sessionId={id} userId={user.id} token={session?.data?.session?.access_token || ""} />;
+  return <GameClient sessionId={id} userId={user.id} token={session?.session?.access_token || ""} />;
 }

@@ -31,8 +31,12 @@ export default function RoomClient({ code, userId, token }: { code: string; user
     const s = getSocket(token);
     setSocket(s);
 
-    s.emit("room:join", { code }, (res: { ok: boolean; error?: string }) => {
-      if (!res.ok) setError(res.error || "Impossible de rejoindre");
+    s.emit("room:join", { code }, (res: { ok: boolean; error?: string; players?: Player[] }) => {
+      if (!res.ok) {
+        setError(res.error || "Impossible de rejoindre");
+        return;
+      }
+      if (res.players) setPlayers(res.players);
     });
 
     s.on("room:player-joined", (p: Player) => {
@@ -50,8 +54,10 @@ export default function RoomClient({ code, userId, token }: { code: string; user
     });
 
     return () => {
-      s.emit("room:leave");
-      disconnectSocket();
+      s.off("room:player-joined");
+      s.off("room:player-left");
+      s.off("game:countdown");
+      s.off("game:started");
     };
   }, [token, code, router]);
 
@@ -74,6 +80,10 @@ export default function RoomClient({ code, userId, token }: { code: string; user
   }
 
   function handleLeave() {
+    if (socket) {
+      socket.emit("room:leave");
+      disconnectSocket();
+    }
     router.push("/lobby");
   }
 
@@ -106,6 +116,12 @@ export default function RoomClient({ code, userId, token }: { code: string; user
       {countdown !== null && (
         <div className={styles.countdownOverlay}>
           <div className={styles.countdownNum}>{countdown}</div>
+        </div>
+      )}
+
+      {error && (
+        <div style={{ position: "fixed", top: 60, left: "50%", transform: "translateX(-50%)", background: "#c00", color: "#fff", padding: "8px 16px", fontFamily: "monospace", zIndex: 100, cursor: "pointer" }} onClick={() => setError("")}>
+          {error}
         </div>
       )}
 

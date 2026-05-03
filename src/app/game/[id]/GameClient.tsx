@@ -52,7 +52,8 @@ export default function GameClient({ sessionId, userId, token }: { sessionId: st
       if (timerRef.current) clearInterval(timerRef.current);
     });
 
-    socket.on("game:results", () => {
+    socket.on("game:results", (data) => {
+      try { sessionStorage.setItem(`results:${sessionId}`, JSON.stringify(data.rankings)); } catch {}
       router.push(`/results/${sessionId}`);
     });
 

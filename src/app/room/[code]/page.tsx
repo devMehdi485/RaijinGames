@@ -10,5 +10,5 @@ export default async function RoomPage({ params }: { params: Promise<{ code: str
 
   const { data: session } = await supabase.auth.getSession();
 
-  return <RoomClient code={code} userId={user.id} token={session?.data?.session?.access_token || ""} />;
+  return <RoomClient code={code} userId={user.id} token={session?.session?.access_token || ""} />;
 }

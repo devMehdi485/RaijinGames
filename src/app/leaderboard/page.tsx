@@ -7,5 +7,5 @@ export default async function LeaderboardPage() {
   const { data: { user } } = await supabase.auth.getUser();
   if (!user) redirect("/");
   const { data: session } = await supabase.auth.getSession();
-  return <LeaderboardClient userId={user.id} token={session?.data?.session?.access_token || ""} />;
+  return <LeaderboardClient userId={user.id} token={session?.session?.access_token || ""} />;
 }

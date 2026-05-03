@@ -12,23 +12,29 @@
       "static/css/app/lobby/page.css",
       "static/chunks/app/lobby/page.js"
     ],
-    "/profile/page": [
+    "/room/[code]/page": [
       "static/chunks/webpack.js",
       "static/chunks/main-app.js",
-      "static/css/app/profile/page.css",
-      "static/chunks/app/profile/page.js"
+      "static/css/app/room/[code]/page.css",
+      "static/chunks/app/room/[code]/page.js"
     ],
-    "/shop/page": [
+    "/game/[id]/page": [
       "static/chunks/webpack.js",
       "static/chunks/main-app.js",
-      "static/css/app/shop/page.css",
-      "static/chunks/app/shop/page.js"
+      "static/css/app/game/[id]/page.css",
+      "static/chunks/app/game/[id]/page.js"
     ],
-    "/leaderboard/page": [
+    "/results/[id]/page": [
       "static/chunks/webpack.js",
       "static/chunks/main-app.js",
-      "static/css/app/leaderboard/page.css",
-      "static/chunks/app/leaderboard/page.js"
+      "static/css/app/results/[id]/page.css",
+      "static/chunks/app/results/[id]/page.js"
+    ],
+    "/page": [
+      "static/chunks/webpack.js",
+      "static/chunks/main-app.js",
+      "static/css/app/page.css",
+      "static/chunks/app/page.js"
     ]
   }
 }

@@ -7,7 +7,6 @@ export function getSocket(token: string): Socket {
 
   socket = io(process.env.NEXT_PUBLIC_BACKEND_URL || "http://localhost:3001", {
     auth: { token },
-    transports: ["websocket", "polling"],
     reconnection: true,
     reconnectionAttempts: 10,
     reconnectionDelay: 1000,

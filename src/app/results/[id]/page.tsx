@@ -8,5 +8,5 @@ export default async function ResultsPage({ params }: { params: Promise<{ id: st
   const { data: { user } } = await supabase.auth.getUser();
   if (!user) redirect("/");
   const { data: session } = await supabase.auth.getSession();
-  return <ResultsClient sessionId={id} userId={user.id} token={session?.data?.session?.access_token || ""} />;
+  return <ResultsClient sessionId={id} userId={user.id} token={session?.session?.access_token || ""} />;
 }
