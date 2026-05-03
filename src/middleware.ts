@@ -1,51 +1,38 @@
 import { createServerClient } from "@supabase/ssr";
 import { NextResponse, type NextRequest } from "next/server";
 
+const publicPaths = ["/", "/auth/callback"];
+const protectedPrefixes = ["/lobby", "/room", "/game", "/results", "/profile", "/leaderboard", "/shop", "/settings"];
+
 export async function middleware(request: NextRequest) {
   let supabaseResponse = NextResponse.next({ request });
-
   const supabase = createServerClient(
     process.env.NEXT_PUBLIC_SUPABASE_URL!,
     process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY!,
     {
       cookies: {
-        getAll() {
-          return request.cookies.getAll();
-        },
+        getAll() { return request.cookies.getAll(); },
         setAll(cookiesToSet) {
-          cookiesToSet.forEach(({ name, value, options }) =>
-            request.cookies.set(name, value)
-          );
+          cookiesToSet.forEach(({ name, value }) => request.cookies.set(name, value));
           supabaseResponse = NextResponse.next({ request });
-          cookiesToSet.forEach(({ name, value, options }) =>
-            supabaseResponse.cookies.set(name, value, options)
-          );
+          cookiesToSet.forEach(({ name, value, options }) => supabaseResponse.cookies.set(name, value, options));
         },
       },
     }
   );
 
-  const {
-    data: { user },
-  } = await supabase.auth.getUser();
+  const { data: { user } } = await supabase.auth.getUser();
+  const path = request.nextUrl.pathname;
 
-  // If on landing page and already logged in, redirect to lobby
-  if (user && request.nextUrl.pathname === "/") {
-    const url = request.nextUrl.clone();
-    url.pathname = "/lobby";
-    return NextResponse.redirect(url);
+  if (user && path === "/") {
+    return NextResponse.redirect(new URL("/lobby", request.url));
   }
 
-  // If on protected route and not logged in, redirect to landing
-  if (!user && request.nextUrl.pathname.startsWith("/lobby")) {
-    const url = request.nextUrl.clone();
-    url.pathname = "/";
-    return NextResponse.redirect(url);
+  if (!user && protectedPrefixes.some((p) => path.startsWith(p))) {
+    return NextResponse.redirect(new URL("/", request.url));
   }
 
   return supabaseResponse;
 }
 
-export const config = {
-  matcher: ["/", "/lobby/:path*"],
-};
+export const config = { matcher: ["/", "/lobby/:path*", "/room/:path*", "/game/:path*", "/results/:path*", "/profile/:path*", "/leaderboard/:path*", "/shop/:path*", "/settings/:path*"] };

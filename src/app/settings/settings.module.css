@@ -1,0 +1,22 @@
+.page { max-width: 480px; margin: 0 auto; min-height: 100vh; padding-bottom: calc(var(--bottom-nav-height) + 16px); }
+.content { padding: 24px 20px; }
+.title { font-family: var(--font-display); font-size: 22px; letter-spacing: -1px; text-align: center; }
+.line { width: 40px; height: 3px; background: var(--text); margin: 12px auto 24px; }
+.section { margin-bottom: 28px; }
+.sectionTitle { font-family: var(--font-display); font-size: 12px; letter-spacing: 1px; margin-bottom: 10px; padding-bottom: 6px; border-bottom: 1px solid var(--border); }
+.inputRow { display: flex; gap: 8px; }
+.input { flex: 1; padding: 12px 14px; border: 2px solid var(--border-strong); font-size: 14px; background: transparent; }
+.input:focus { border-color: var(--text); }
+.saveBtn { padding: 12px 20px; background: var(--bg-dark); color: var(--text-invert); border: none; font-size: 12px; font-weight: 700; cursor: pointer; letter-spacing: 0.5px; font-family: inherit; }
+.saveBtn:disabled { opacity: 0.5; }
+.message { font-size: 12px; margin-top: 8px; color: var(--text-light); }
+.avatarGrid { display: grid; grid-template-columns: repeat(6, 1fr); gap: 8px; }
+.avatarOption { aspect-ratio: 1; border: 2px solid var(--border); display: flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 700; cursor: pointer; transition: border-color 0.15s; }
+.avatarOption:hover { border-color: var(--border-strong); }
+.hint { font-size: 11px; color: var(--text-muted); margin-top: 8px; }
+.infoRow { display: flex; justify-content: space-between; align-items: center; padding: 10px 0; border-bottom: 1px solid var(--border); }
+.infoLabel { font-size: 11px; color: var(--text-muted); letter-spacing: 1px; }
+.infoVal { font-size: 13px; }
+.logoutBtn { width: 100%; padding: 14px; background: transparent; border: 2px solid var(--border-strong); color: var(--text); font-size: 13px; font-weight: 700; cursor: pointer; display: flex; align-items: center; justify-content: center; gap: 8px; margin-top: 12px; transition: background 0.15s; font-family: inherit; letter-spacing: 0.5px; }
+.logoutBtn:hover { background: var(--bg-dark); color: var(--text-invert); }
+.version { text-align: center; margin-top: 24px; font-size: 11px; color: #ccc; }

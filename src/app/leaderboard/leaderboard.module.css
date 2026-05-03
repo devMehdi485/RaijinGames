@@ -1,0 +1,22 @@
+.page { max-width: 480px; margin: 0 auto; min-height: 100vh; padding-bottom: calc(var(--bottom-nav-height) + 16px); }
+.content { padding: 0 20px; }
+.header { text-align: center; padding: 24px 0 16px; }
+.title { font-family: var(--font-display); font-size: 22px; letter-spacing: -1px; }
+.line { width: 40px; height: 3px; background: var(--text); margin: 12px auto 0; }
+.tabs { display: flex; border-bottom: 2px solid var(--border-strong); margin-bottom: 12px; }
+.tab { flex: 1; padding: 10px; text-align: center; font-size: 11px; font-weight: 700; letter-spacing: 1px; cursor: pointer; border: none; background: transparent; color: var(--text-muted); transition: color 0.15s; font-family: inherit; }
+.tabActive { color: var(--text); position: relative; }
+.tabActive::after { content: ''; position: absolute; bottom: -2px; left: 20%; right: 20%; height: 2px; background: var(--text); }
+.loading, .empty { text-align: center; padding: 40px 0; font-size: 13px; color: var(--text-muted); }
+.list { display: flex; flex-direction: column; gap: 4px; }
+.row { display: flex; align-items: center; gap: 10px; padding: 12px; border: 1.5px solid var(--border); transition: border-color 0.15s; }
+.row:hover { border-color: var(--border-strong); }
+.rowMe { border-color: var(--border-strong); border-width: 2px; }
+.rowTop { border-color: var(--border-strong); }
+.rank { width: 28px; text-align: center; font-family: var(--font-display); font-size: 13px; color: var(--text-muted); flex-shrink: 0; }
+.rankBadge { width: 24px; height: 24px; border: 2px solid var(--border-strong); display: flex; align-items: center; justify-content: center; font-family: var(--font-display); font-size: 12px; color: var(--text); }
+.avatar { width: 32px; height: 32px; border: 1.5px solid var(--border-strong); display: flex; align-items: center; justify-content: center; font-size: 11px; font-weight: 700; flex-shrink: 0; }
+.info { flex: 1; min-width: 0; }
+.name { font-size: 13px; font-weight: 700; }
+.sub { font-size: 10px; color: var(--text-muted); margin-top: 1px; }
+.value { font-family: var(--font-display); font-size: 15px; flex-shrink: 0; }

@@ -1,147 +1,19 @@
-.card {
-  background: var(--bg-dark);
-  padding: 28px 24px 32px;
-  position: relative;
-  width: 100%;
-}
-
-.card::before {
-  content: '';
-  position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  height: 3px;
-  background: repeating-linear-gradient(
-    90deg,
-    var(--bg-dark) 0,
-    var(--bg-dark) 6px,
-    var(--bg) 6px,
-    var(--bg) 10px
-  );
-}
-
-.tabs {
-  display: flex;
-  margin-bottom: 24px;
-}
-
-.tab {
-  flex: 1;
-  padding: 10px;
-  text-align: center;
-  font-size: 12px;
-  font-weight: 700;
-  cursor: pointer;
-  border: 1.5px solid #333;
-  color: #555;
-  background: transparent;
-  letter-spacing: 1px;
-  transition: color 0.15s, border-color 0.15s;
-}
-
-.tabActive {
-  color: var(--text-invert);
-  border-color: var(--text-invert);
-}
-
-.field {
-  margin-bottom: 14px;
-}
-
-.field label {
-  display: block;
-  font-size: 10px;
-  color: #666;
-  margin-bottom: 5px;
-  letter-spacing: 1.5px;
-}
-
-.field input {
-  width: 100%;
-  padding: 12px 14px;
-  background: var(--bg-input);
-  border: 1.5px solid var(--border-dark);
-  color: var(--text-invert);
-  font-size: 14px;
-  transition: border-color 0.2s;
-}
-
-.field input:focus {
-  border-color: var(--text-invert);
-}
-
-.field input::placeholder {
-  color: #444;
-}
-
-.error {
-  color: #e24b4a;
-  font-size: 12px;
-  margin-bottom: 12px;
-  text-align: center;
-}
-
-.submit {
-  width: 100%;
-  padding: 14px;
-  background: var(--bg);
-  color: var(--bg-dark);
-  border: none;
-  font-size: 13px;
-  font-weight: 700;
-  cursor: pointer;
-  font-family: var(--font-display);
-  letter-spacing: 1px;
-  margin-top: 6px;
-  transition: opacity 0.15s;
-}
-
-.submit:hover {
-  opacity: 0.85;
-}
-
-.submit:disabled {
-  opacity: 0.5;
-  cursor: not-allowed;
-}
-
-.divider {
-  text-align: center;
-  color: #444;
-  font-size: 11px;
-  margin: 18px 0;
-  position: relative;
-}
-
-.divider::before,
-.divider::after {
-  content: '';
-  position: absolute;
-  top: 50%;
-  width: calc(50% - 16px);
-  height: 1px;
-  background: var(--border-dark);
-}
-
-.divider::before { left: 0; }
-.divider::after { right: 0; }
-
-.google {
-  width: 100%;
-  text-align: center;
-  color: var(--text-muted);
-  border: 1.5px solid var(--border-dark);
-  padding: 12px;
-  font-size: 12px;
-  font-weight: 500;
-  cursor: pointer;
-  background: transparent;
-  letter-spacing: 0.5px;
-  transition: border-color 0.2s, color 0.2s;
-}
-
-.google:hover {
-  border-color: var(--border-dark-hover);
-  color: #ccc;
-}
+.card { background: var(--bg-dark); padding: 28px 24px 32px; position: relative; width: 100%; }
+.card::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 3px; background: repeating-linear-gradient(90deg, var(--bg-dark) 0, var(--bg-dark) 6px, var(--bg) 6px, var(--bg) 10px); }
+.tabs { display: flex; margin-bottom: 24px; }
+.tab { flex: 1; padding: 10px; text-align: center; font-size: 12px; font-weight: 700; cursor: pointer; border: 1.5px solid #333; color: #555; background: transparent; letter-spacing: 1px; transition: color 0.15s, border-color 0.15s; }
+.tabActive { color: var(--text-invert); border-color: var(--text-invert); }
+.field { margin-bottom: 14px; }
+.field label { display: block; font-size: 10px; color: #666; margin-bottom: 5px; letter-spacing: 1.5px; }
+.field input { width: 100%; padding: 12px 14px; background: var(--bg-input); border: 1.5px solid var(--border-dark); color: var(--text-invert); font-size: 14px; transition: border-color 0.2s; }
+.field input:focus { border-color: var(--text-invert); }
+.field input::placeholder { color: #444; }
+.error { color: #e24b4a; font-size: 12px; margin-bottom: 12px; text-align: center; }
+.submit { width: 100%; padding: 14px; background: var(--bg); color: var(--bg-dark); border: none; font-size: 13px; font-weight: 700; cursor: pointer; font-family: var(--font-display); letter-spacing: 1px; margin-top: 6px; transition: opacity 0.15s; }
+.submit:hover { opacity: 0.85; }
+.submit:disabled { opacity: 0.5; cursor: not-allowed; }
+.divider { text-align: center; color: #444; font-size: 11px; margin: 18px 0; position: relative; }
+.divider::before, .divider::after { content: ''; position: absolute; top: 50%; width: calc(50% - 16px); height: 1px; background: var(--border-dark); }
+.divider::before { left: 0; } .divider::after { right: 0; }
+.google { width: 100%; text-align: center; color: var(--text-muted); border: 1.5px solid var(--border-dark); padding: 12px; font-size: 12px; font-weight: 500; cursor: pointer; background: transparent; letter-spacing: 0.5px; transition: border-color 0.2s, color 0.2s; }
+.google:hover { border-color: var(--border-dark-hover); color: #ccc; }

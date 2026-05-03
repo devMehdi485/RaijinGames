@@ -1,79 +1,51 @@
-.main {
-  max-width: 480px;
-  margin: 0 auto;
-  min-height: 100vh;
-  padding: 0 24px;
-}
-
-.nav {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  padding: 20px 0 16px;
-  border-bottom: 1px solid var(--border);
-}
-
-.logo {
-  font-family: var(--font-display);
-  font-size: 18px;
-  color: var(--text);
-  display: flex;
-  align-items: baseline;
-  gap: 5px;
-}
-
-.logoSub {
-  font-size: 11px;
-  font-weight: 400;
-  color: var(--text-muted);
-  letter-spacing: 2px;
-  font-family: var(--font-body);
-}
-
-.logoutBtn {
-  font-size: 11px;
-  color: var(--text);
-  border: 1.5px solid var(--text);
-  padding: 6px 14px;
-  background: transparent;
-  cursor: pointer;
-  font-weight: 500;
-  letter-spacing: 0.5px;
-  transition: opacity 0.15s;
-}
-
-.logoutBtn:hover {
-  opacity: 0.7;
-}
-
-.content {
-  padding: 60px 0;
-  text-align: center;
-}
-
-.title {
-  font-family: var(--font-display);
-  font-size: 32px;
-  color: var(--text);
-  letter-spacing: -1px;
-}
-
-.subtitle {
-  font-size: 14px;
-  color: var(--text-light);
-  margin-top: 12px;
-  line-height: 1.6;
-}
-
-.line {
-  width: 40px;
-  height: 3px;
-  background: var(--text);
-  margin: 24px auto;
-}
-
-.userId {
-  font-family: monospace;
-  font-size: 12px;
-  color: var(--text-muted);
-}
+.page { max-width: 480px; margin: 0 auto; min-height: 100vh; padding-bottom: calc(var(--bottom-nav-height) + 16px); }
+.content { padding: 0 20px; }
+.actions { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; padding-top: 20px; }
+.actionBtn { border: 2px solid var(--border-strong); padding: 22px 16px; background: transparent; cursor: pointer; text-align: left; font-family: inherit; transition: background 0.15s; position: relative; overflow: hidden; }
+.actionBtn:hover { background: var(--bg-surface); }
+.actionCorner { position: absolute; top: 0; right: 0; border-style: solid; border-width: 0 24px 24px 0; border-color: transparent var(--border-strong) transparent transparent; opacity: 0; transition: opacity 0.15s; }
+.actionBtn:hover .actionCorner { opacity: 1; }
+.primary { background: var(--bg-dark); border-color: var(--bg-dark); }
+.primary:hover { background: #1a1a1a; }
+.primary .actionTitle, .primary .actionIcon { color: var(--text-invert); }
+.primary .actionDesc { color: #555; }
+.primary .actionCorner { border-color: transparent var(--text-invert) transparent transparent; }
+.actionIcon { margin-bottom: 8px; }
+.actionTitle { font-family: var(--font-display); font-size: 14px; margin-bottom: 4px; }
+.actionDesc { font-size: 11px; color: var(--text-muted); line-height: 1.4; }
+.divider { height: 2px; background: var(--border-strong); margin: 20px 0; position: relative; display: flex; justify-content: space-between; }
+.divider span { width: 8px; height: 8px; background: var(--border-strong); transform: rotate(45deg) translateY(-3px); }
+.cardWrap { margin-bottom: 20px; }
+.createView, .joinView { padding-top: 20px; }
+.sectionTitle { font-family: var(--font-display); font-size: 13px; letter-spacing: -0.5px; margin-bottom: 14px; }
+.universeScroll { display: flex; gap: 8px; overflow-x: auto; padding-bottom: 8px; margin-bottom: 20px; }
+.uni { border: 2px solid var(--border); padding: 14px 18px; cursor: pointer; flex-shrink: 0; transition: all 0.15s; background: transparent; font-family: inherit; position: relative; overflow: hidden; }
+.uni::before { content: ''; position: absolute; inset: 0; background: repeating-linear-gradient(0deg, transparent 0, transparent 3px, rgba(0,0,0,0.015) 3px, rgba(0,0,0,0.015) 4px); }
+.uni:hover { border-color: var(--border-strong); }
+.uniSelected { border-color: var(--border-strong); background: var(--bg-dark); }
+.uniSelected .uniName { color: var(--text-invert); }
+.uniName { font-size: 12px; font-weight: 700; position: relative; }
+.modeGrid { display: flex; flex-direction: column; gap: 8px; margin-bottom: 16px; }
+.mode { border: 2px solid var(--border); padding: 16px; cursor: pointer; text-align: left; transition: all 0.15s; background: transparent; font-family: inherit; display: flex; align-items: center; gap: 14px; position: relative; }
+.mode::after { content: ''; position: absolute; bottom: 0; left: 0; right: 0; height: 3px; background: var(--border-strong); transform: scaleX(0); transition: transform 0.15s; }
+.mode:hover::after { transform: scaleX(1); }
+.mode:hover { border-color: var(--border-strong); }
+.modeSelected { border-color: var(--border-strong); background: var(--bg-dark); }
+.modeSelected .modeName, .modeSelected .modeIcon { color: var(--text-invert); }
+.modeSelected .modeDesc { color: #666; }
+.modeSelected::after { display: none; }
+.modeIcon { flex-shrink: 0; }
+.modeName { font-family: var(--font-display); font-size: 13px; }
+.modeDesc { font-size: 11px; color: var(--text-muted); margin-top: 2px; }
+.error { color: #e24b4a; font-size: 12px; text-align: center; margin-bottom: 8px; }
+.createBtn { width: 100%; padding: 16px; background: var(--bg-dark); color: var(--text-invert); border: none; font-size: 14px; font-family: var(--font-display); letter-spacing: 1px; cursor: pointer; transition: opacity 0.15s; position: relative; overflow: hidden; }
+.createBtn:hover { opacity: 0.9; }
+.createBtn:disabled { opacity: 0.5; }
+.backBtn { width: 100%; padding: 14px; background: transparent; color: var(--text); border: 2px solid var(--border); font-size: 12px; font-weight: 500; cursor: pointer; margin-top: 8px; transition: border-color 0.15s; }
+.backBtn:hover { border-color: var(--border-strong); }
+.joinRow { display: flex; gap: 8px; }
+.joinInput { flex: 1; padding: 14px; border: 2px solid var(--border-strong); font-size: 18px; font-family: var(--font-display); letter-spacing: 4px; text-transform: uppercase; text-align: center; background: transparent; }
+.joinInput::placeholder { color: #ccc; font-size: 14px; letter-spacing: 2px; }
+.joinBtn { padding: 14px 28px; background: var(--bg-dark); color: var(--text-invert); border: 2px solid var(--bg-dark); font-size: 14px; font-family: var(--font-display); letter-spacing: 1px; cursor: pointer; }
+.joinBtn:disabled { opacity: 0.4; }
+.joinHint { text-align: center; margin-top: 12px; font-size: 11px; color: var(--text-muted); }
